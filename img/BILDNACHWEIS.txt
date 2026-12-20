@@ -1,0 +1,27 @@
+Bildnachweis – Demo „Company“ Landscape (Santee, CA), Version 2, Vorlage evplandscape.com
+Alle Fotos von Unsplash (Unsplash-Lizenz, kostenlos, keine Namensnennung nötig).
+Keine Fotos des Kunden verwendet. Nur Fotos außerhalb der „Sponsored“-Blöcke.
+
+hero.jpg, hero-m.jpg  photo-1694885090746-d90472e11c0e  Brian Wangenheim     Überdachte Terrasse mit Grill und Pool
+intro.jpg             photo-1696846912293-9a8013e17403  Tile Merchant Ireland Überdachte Terrasse mit Sitzgruppe
+s-wall.jpg            photo-1761637822987-282e320d7ee9  Sergej (Unsplash)    Natursteinmauer mit Pflaster
+s-patio.jpg           photo-1696846912973-3233cc80bf86  Tile Merchant Ireland Terrasse mit Pergola
+s-landscape.jpg       photo-1715090576114-c07384af2069  Clay Banks           Garten mit Sitzbereich
+s-turf.jpg            photo-1783125127243-49158bb610a5  Salvo Media LLC      Haus mit Pool und Rasen
+s-concrete.jpg        photo-1778869290979-6f09567a0eee  Julia A. Keirns      Betonterrasse mit Feuerstelle
+c1.jpg                photo-1792628953670-e9e307fa546d  Josh Lemmon          Betonterrasse im Garten
+c2.jpg                photo-1783125127341-81112b795c23  Salvo Media LLC      Betoneinfahrt
+v1.jpg                photo-1780732658907-33c2e90a902c  Sergej (Unsplash)    Geschwungener Pflasterweg
+v2.jpg                photo-1761637822930-fb1c1a3df94d  Sergej (Unsplash)    Pflasterfläche mit Mauer
+t1.jpg                photo-1763479142885-47f05d01cad1  Shoham Avisrur       Pool mit Rasenfläche
+band.jpg              photo-1787237876710-286560d4ff2f  Clay Banks           Pool mit Liegen auf Steinterrasse
+t3.jpg                photo-1796152479674-01fb6dbe01ca  Alef Morais          Trittsteine im Rasen
+
+Hinweis: c1 und c2 werden auch in der Demo reynolds-concrete verwendet.
+Schrift: Inter (SIL OFL), lokal eingebunden.
+Echt (von evplandscape.com): Santee CA, Leistungen, Galerie-Kategorien, 3 Schritte zum Angebot,
+Öffnungszeiten, FAQ-Themen, Formularfelder. Name/Telefon/E-Mail sind Platzhalter.
+
+Video: video/garden-*.mp4, garden-poster.jpg – Mixkit #43697 „Gardener arranging the soil for a plant“,
+Mixkit Stock Video Free License (nicht Restricted), https://mixkit.co/free-stock-video/gardener-arranging-the-soil-for-a-plant-43697/
+Schrift Überschriften: Archivo (SIL OFL), lokal eingebunden.
